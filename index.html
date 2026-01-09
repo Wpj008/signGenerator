@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Generator</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="sign_css.css">
+</head>
+<body>
+    
+    <div class="container-fluid">
+       
+        <div class="row">
+       
+            <div class="col-6">
+
+                  <p class="text-center sub_title">Données</p>
+                    <form action="">
+                        <div>
+                            <label for="nameAndSurname">Nom et prenom</label>
+                            <input class="form-control" type="text" palceholder="Votre nom et prenom" name="nameAndSurname" id="nameAndSurname">
+                        </div>
+
+                         <hr >
+
+                       <div>
+                                <label for="picture">Photo</label>
+                                <input class="form-control" type="text" palceholder="Lien vers votre photo" name="picture" id="picture">
+                       </div>
+
+                              <hr>
+                        <div>
+
+                             <label for="mail">Adresse mail</label>
+                             <input class="form-control" type="mail" palceholder="Votre mail" name="mail" id="mail">
+                        </div>
+                           <hr>
+
+                        <div>
+                               <label for="job">Votre Poste</label>
+                               <input  class="form-control" type="text" palceholder="Votre poste" name="job" id="job">
+                        </div>
+
+                        <hr >
+               
+                        <div>
+
+                            <div>
+
+                                    <label for="Tel">Tel</label>
+                                    <input class="form-control" type="text" palceholder="Votre adresse" name="Tel" id="Tel">
+                            </div>
+                        
+                     
+                       
+                
+                    
+                        </div>
+
+                         <div>
+                    
+                            <button id="generate" class="btn btn-success mt-3" >Générer</button>
+                            <button id="copy" class="btn btn-warning mt-3">Copier dans le presse papier</button>
+                
+                        </div>
+
+                    </form>
+
+            </div>
+                    
+
+         
+    
+
+
+            <div class="col-6">
+
+                <p class="text-center sub_title">Disposition</p>
+
+                <div class="mt-4">
+
+                
+                    <input class="form-check-control" type="radio" id="left" name="structure" value="left" />
+                    <label class="form-check-label" for="left">photo à gauche</label>
+
+                    <input class="form-check-control" type="radio" id="center" name="structure" value="center" />
+                    <label class="form-check-label" for="center">photo au centre</label>
+
+                    <input  class="form-check-control" type="radio" id="right" name="structure" value="right" />
+                    <label class="form-check-label" for="right">photo à droite</label>
+                  
+                </div>
+
+                <div class="mt-4">
+
+                    <p class="text-center sub_title"> nom et prenom</p>
+
+                    <input class="form-check-control checkboxName" type="checkbox" id="bold_name" name="bold_name"  />
+                    <label for="bold_name">Gras</label>
+
+                    <input class="form-check-control checkboxName" type="checkbox" id="italic_name" name="italic_name"  />
+                    <label for="italic_name">Italique</label>
+
+                    <input class="form-check-control checkboxName" type="checkbox" id="underline_name" name="underline_name"  />
+                    <label for="underline_name">Souligner</label>
+
+                    <div>
+
+                        <label class="form-check-label" for="color_name">couleur du texte</label>
+                        <input class="form-check-control" type="color" name="color" id="color_name">
+
+                    </div>
+                </div>
+
+                <div class="mt-4">
+                
+                    <p class="text-center sub_title"> photo</p>
+
+                    <input class="form-check-control" type="radio" id="round" name="circle_picture" value="round" />
+                    <label class="form-check-label" for="round">Bord arrondie</label>
+
+                    <input class="form-check-control" type="radio" id="circle" name="circle_picture" value="circle" />
+                    <label class="form-check-label" for="circle">Photo en cercle</label>
+                </div>
+
+                <div class="mt-4">
+
+
+                    <p class="text-center sub_title">  Mail</p>
+
+
+                    <input class="form-check-control checkboxMail"  type="checkbox" id="bold_mail" name="bold_mail"  />
+                    <label for="bold_mail">Gras</label>
+
+                    <input class="form-check-control checkboxMail"  type="checkbox" id="italic_mail" name="italic_mail"  />
+                    <label for="italic_mail">Italique</label>
+
+                    <input class="form-check-control checkboxMail"  type="checkbox" id="underline_mail" name="underline_mail"  />
+                    <label for="underline_mail">Souligner</label>
+
+                    <div>
+
+                        <label class="form-check-label" for="color_mail">couleur du texte</label>
+                        <input class="form-check-control"  class="form-check-input" type="color" name="color" id="color_mail">
+
+                    </div>
+
+                </div>
+
+                <div class="mt-4">
+
+                    <p class="text-center sub_title">  Job</p>
+
+
+                    <input class="form-check-control checkboxJob"  type="checkbox" id="bold_job" name="bold_job"  />
+                    <label for="bold_job">Gras</label>
+
+                    <input class="form-check-control checkboxJob"  type="checkbox" id="italic_job" name="italic_job"  />
+                    <label for="italic_job">Italique</label>
+
+                    <input class="form-check-control checkboxJob"  type="checkbox" id="underline_job" name="underline_job"  />
+                    <label for="underline_job">Souligner</label>
+
+                    <div>
+
+                        <label class="form-check-label" for="color_job">couleur du texte</label>
+                        <input class="form-check-control"  type="color" name="color" id="color_job">
+
+                    </div>
+
+                </div>
+
+                <div class="mt-4">
+
+
+                    <p class="text-center sub_title">  Tel</p>
+
+
+                    <input class="form-check-control checkboxTel"  type="checkbox" id="bold_Tel" name="bold_Tel"  />
+                    <label for="bold_Tel">Gras</label>
+
+                    <input class="form-check-control checkboxTel"  type="checkbox" id="italic_Tel" name="italic_Tel"  />
+                    <label for="italic_Tel">Italique</label>
+
+                    <input class="form-check-control checkboxTel"  type="checkbox" id="underline_Tel" name="underline_Tel"  />
+                    <label for="underline_Tel">Souligner</label>
+
+                    <div>
+
+                        <label class="form-check-label" for="color_Tel">couleur du texte</label>
+                        <input class="form-check-control" type="color" name="color" id="color_Tel">
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+        <div id="area_contenaire">
+
+            <label for="signform">Signature</label>
+            <textarea cols="60" rows="20" placeholder="" name="signform" id="signform">
+
+            </textarea>
+        </div>
+    </div>
+
+    <div class="my_container" id="container_one">
+
+        <div class="left_container_left">
+            <img class="sign_picture" src="" alt="ma photo">
+
+        </div>
+
+        <div class="left_container_right">
+
+            <p class="sign_name"></p>
+            <p class="sign_mail"></p>
+            <p class="sign_job"></p>
+            <p class="sign_tel"></p>
+
+
+        </div>
+        
+        <style>
+
+            .my_container {
+                display: flex;
+               border : 2px solid black;
+               padding: 10px;
+               width: 30%;
+             
+            }
+
+            img{
+                width: 100px;
+                height: 100px;
+            }
+
+            .left_container_left {
+              flex-direction: row-reverse;
+       
+            justify-content: start;
+
+            }
+
+            .left_container_right {
+            
+                flex-direction: row;
+                
+                justify-self: flex-end;
+            }
+
+        </style>
+
+    </div>
+    <div class="my_container" id="container_two">
+
+        <div class="center_contenaire">
+
+            <div>
+                <img class="sign_picture" src="" alt="ma photo">
+            </div>
+
+            <div>
+                <p class="sign_name"></p>
+                <p class="sign_mail"></p>
+                <p class="sign_job"></p>
+                <p class="sign_tel"></p>
+            </div>
+
+        </div >
+
+        <style>
+
+.my_container {
+                display: flex;
+               border : 2px solid black;
+               padding: 10px;
+               width: 30%;
+             
+            }
+
+            img{
+                width: 100px;
+                height: 100px;
+            }
+            .center_contenaire {
+               
+           align-items: center;
+
+            justify-content: center;
+            }
+
+           
+
+        </style>
+    </div>
+    <div class="my_container" id="container_three">
+
+        <div class="right_container_left">
+
+            <p class="sign_name"></p>
+            <p class="sign_mail"></p>
+            <p class="sign_job"></p>
+            <p class="sign_tel"></p>
+
+        </div>
+
+        <div class="right_container_right">
+
+            <img class="sign_picture" src="" alt="ma photo">
+
+        </div>
+
+        <style>
+
+.my_container {
+                display: flex;
+               border : 2px solid black;
+               padding: 10px;
+               width: 30%;
+             
+            }
+
+            img{
+                width: 150px;
+                height: 120px;
+            }
+
+            .right_container_left {
+               
+              flex-direction: row-reverse;
+       
+            justify-content: start;
+         
+            }
+
+            .right_container_right {
+                
+                flex-direction: row;
+                
+                justify-self: flex-end;
+       
+            }
+/*AJOUT CSS*/
+
+            body {
+    background-color: #f2f2f2;
+}
+
+.container-fluid {
+    max-width: 1400px;
+    margin: auto;
+    padding: 20px;
+}
+
+.sub_title {
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 20px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #ccc;
+}
+
+.col-6 {
+    background: #ffffff;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+form > div {
+    margin-bottom: 18px;
+}
+
+label {
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+input.form-control {
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 8px 10px;
+}
+
+.mt-4 {
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #fafafa;
+}
+
+.mt-4 input {
+    margin-right: 5px;
+    margin-left: 10px;
+}
+
+button {
+    border-radius: 6px;
+    padding: 6px 14px;
+}
+
+#generate {
+    margin-right: 10px;
+}
+
+#area_contenaire {
+    margin-top: 30px;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    padding: 15px;
+    background: #ffffff;
+}
+
+#signform {
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 10px;
+    font-family: monospace;
+    font-size: 13px;
+}
+
+.my_container {
+    margin-top: 25px;
+    border: 2px solid #000;
+    border-radius: 6px;
+    padding: 12px;
+    background: #ffffff;
+}
+
+.sign_picture {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.sign_name,
+.sign_mail,
+.sign_job,
+.sign_tel {
+    margin: 3px 0;
+}
+
+        </style>
+    </div>
+
+    <script src="./js/disposition.js"></script>
+    <script src="./js/name.js"></script>
+    <script src="./js/picture.js"></script>
+    <script src="./js/mail.js"></script>
+    <script src="./js/job.js"></script>
+    <script src="./js/tel.js"></script>
+    <script src="./js/app.js"></script>
+    <script src="./js/copy.js"></script>
+</body>
+</html>
